@@ -11,7 +11,7 @@ export async function onRequestPost({ request, env }) {
     if (!EMAIL_RE.test(email)) return json({ error: "Please enter a valid email" }, 400);
 
     const origin = new URL(request.url).origin;
-    const amount = String(parseInt(env.EBOOK_PRICE_CENTS || "2900", 10));
+    const amount = String(parseInt(env.EBOOK_PRICE_CENTS || "4900", 10));
     const session = await stripe(env, "POST", "/v1/checkout/sessions", {
       mode: "payment",
       customer_email: email,

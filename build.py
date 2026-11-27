@@ -11,7 +11,7 @@ SITE = {
     "email": "admin@istatecorp.com.sg",
     "registration_note": "",  # fill in only once exact wording is confirmed
 }
-EBOOK_PRICE = 29  # SGD. Must match EBOOK_PRICE_CENTS (default 2900) in the Cloudflare settings.
+EBOOK_PRICE = 49  # SGD. Must match EBOOK_PRICE_CENTS (default 4900) in the Cloudflare settings.
 EBOOK_TITLE = "The Singapore Business Blueprint"
 EBOOK_SUB = "A plain-English guide to starting, running and growing a company in Singapore"
 
