@@ -1,0 +1,8 @@
+name = "isc-website"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "./public"
+
+# Private storage for the ebook PDF (create bucket "isc-ebooks", upload as ebook.pdf)
+[[r2_buckets]]
+binding = "EBOOKS"
+bucket_name = "isc-ebooks"
